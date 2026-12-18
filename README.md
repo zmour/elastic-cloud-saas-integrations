@@ -50,6 +50,18 @@ Intégrations retenues pour cette famille dans le [lot 3 (décision Go / No-Go)]
 | `miro` | Miro | APPROVE | Sentinel (Miro) |
 | `mulesoft` | MuleSoft Anypoint | APPROVE | Sentinel ; Google SecOps |
 
+Lot 4 ([décision Go / No-Go détaillée](docs/lot4-go-no-go.md)) :
+
+| Package | Produit | Décision | Preuve de demande |
+|---|---|---|---|
+| `appomni` | AppOmni | APPROVE | Datadog appomni ; Google SecOps ; Panther |
+| `obsidian_security` | Obsidian Security | APPROVE | Sentinel « Obsidian Datasharing » ; Datadog obsidian-security ; Google SecOps |
+| `valence` | Valence Security | APPROVE | Sentinel : Valence Security ; Google SecOps VALENCE |
+| `n8n` | n8n | APPROVE | Datadog n8n ; Google SecOps N8N_SECURITY_AUDIT_LOGS |
+| `sentry` | Sentry | APPROVE | Google SecOps : parser Sentry |
+| `dynatrace` | Dynatrace (audit, problèmes, sécurité) | APPROVE | Sentinel : Dynatrace ; Google SecOps DYNATRACE |
+| `ngrok` | ngrok | APPROVE | Datadog ngrok |
+
 ## Autres familles
 
 - [elastic-identity-integrations](https://github.com/zmour/elastic-identity-integrations) : les sources d'identité, d'IAM et de PAM
