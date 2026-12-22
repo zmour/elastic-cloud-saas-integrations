@@ -34,7 +34,7 @@ Le workflow *test-package* (Actions → Run workflow) lance les tests `elastic-p
 | `zendesk` | Zendesk | Collect audit logs from Zendesk with Elastic Agent. | `^8.19.0 \|\| ^9.1.0` | [#23157](https://github.com/elastic/integrations/pull/23157) |
 | `teamviewer` | TeamViewer | Collect audit events and connection reports from TeamViewer with Elastic Agent. | `^8.19.0 \|\| ^9.1.0` | [#23158](https://github.com/elastic/integrations/pull/23158) |
 | `webex` | Cisco Webex Control Hub | Collect admin audit events and user sign-in/sign-out events from Cisco Webex Control Hub with Elastic Agent. | `^9.4.0` | [#23196](https://github.com/elastic/integrations/pull/23196) |
-| `lacework` | Lacework FortiCNAPP | Collect alerts from Lacework FortiCNAPP (cloud, workload, container and identity threats) with Elastic Agent. | `^8.19.0 \|\| ^9.1.0` | — (pas encore soumise) |
+| `lacework` | Lacework FortiCNAPP | Collect alerts from Lacework FortiCNAPP (cloud, workload, container and identity threats) with Elastic Agent. | `^8.19.0 \|\| ^9.1.0` | [#23347](https://github.com/elastic/integrations/pull/23347) |
 
 ## À venir
 
