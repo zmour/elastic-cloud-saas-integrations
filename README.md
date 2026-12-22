@@ -34,6 +34,7 @@ Le workflow *test-package* (Actions → Run workflow) lance les tests `elastic-p
 | `zendesk` | Zendesk | Collect audit logs from Zendesk with Elastic Agent. | `^8.19.0 \|\| ^9.1.0` | [#23157](https://github.com/elastic/integrations/pull/23157) |
 | `teamviewer` | TeamViewer | Collect audit events and connection reports from TeamViewer with Elastic Agent. | `^8.19.0 \|\| ^9.1.0` | [#23158](https://github.com/elastic/integrations/pull/23158) |
 | `webex` | Cisco Webex Control Hub | Collect admin audit events and user sign-in/sign-out events from Cisco Webex Control Hub with Elastic Agent. | `^9.4.0` | [#23196](https://github.com/elastic/integrations/pull/23196) |
+| `lacework` | Lacework FortiCNAPP | Collect alerts from Lacework FortiCNAPP (cloud, workload, container and identity threats) with Elastic Agent. | `^8.19.0 \|\| ^9.1.0` | — (pas encore soumise) |
 
 ## À venir
 
@@ -42,7 +43,6 @@ Intégrations retenues pour cette famille dans le [lot 3 (décision Go / No-Go)]
 | Package | Produit | Décision | Preuve de demande |
 |---|---|---|---|
 | `orca_security` | Orca Security | APPROVE | Issue elastic #1143 (fermée sans package) ; Sentinel ; Datadog ; Google SecOps SOAR |
-| `lacework` | Lacework FortiCNAPP | APPROVE | Datadog ; parser Google SecOps |
 | `aqua_security` | Aqua Security | APPROVE | Datadog ; Google SecOps ; app Sumo Logic |
 | `databricks` | Databricks | APPROVE | Sentinel ; app Sumo Logic (Databricks Audit) |
 | `bigid` | BigID | APPROVE | Sentinel (BigID) |
